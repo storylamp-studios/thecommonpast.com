@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>The Common Past</title>
+  <link>https://thecommonpast.com/</link>
+  <atom:link href="https://thecommonpast.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <description>How ordinary people lived: what families ate, how they kept warm, worked and got through the year, from Roman kitchens to Joseon winters. Calm, sourced history documentaries, about twenty minutes each. Narration is AI-generated; facts are drawn from Wikipedia.</description>
+  <itunes:summary>How ordinary people lived: what families ate, how they kept warm, worked and got through the year, from Roman kitchens to Joseon winters. Calm, sourced history documentaries, about twenty minutes each. Narration is AI-generated; facts are drawn from Wikipedia.</itunes:summary>
+  <itunes:author>The Common Past</itunes:author>
+  <itunes:owner><itunes:name>The Common Past</itunes:name><itunes:email>storylamp.studios@gmail.com</itunes:email></itunes:owner>
+  <itunes:image href="https://thecommonpast.com/podcast/cover.jpg"/>
+  <itunes:category text="History"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>Life in Joseon Dynasty Market Day: Peddlers, Coins and Lunch</title>
+   <description>Life in Joseon dynasty market days were loud, crowded and full of surprises. Follow a commoner family and a bobusang peddler through one five-day market. Watch it with pictures: https://www.youtube.com/watch?v=8-EUK3v6Ikw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/c18ba25727.mp3" length="10756945" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-c18ba25727</guid>
+   <pubDate>Sat, 05 Dec 2026 15:59:41 +0000</pubDate>
+   <itunes:duration>1345</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Winter: Ondol, Kimchi and the Hanok</title>
+   <description>Life in Joseon dynasty winter, told through one ordinary village family: how a heated stone floor, a month of kimchi making and a thatched hanok carried them to spring. Watch it with pictures: https://www.youtube.com/watch?v=g4IckB1xFnc</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/5e834b70b6.mp3" length="10402096" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-5e834b70b6</guid>
+   <pubDate>Fri, 04 Dec 2026 14:04:43 +0000</pubDate>
+   <itunes:duration>1300</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Goryeo Dynasty Daily Life: Not the Korean Food You Know</title>
+   <description>Goryeo dynasty daily life began at the hearth. Follow an ordinary farming family through one day of meals in medieval Korea, about nine hundred years ago. Watch it with pictures: https://www.youtube.com/watch?v=J5UE5H5VGRU</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/2002a8fe8d.mp3" length="10568440" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-2002a8fe8d</guid>
+   <pubDate>Thu, 03 Dec 2026 21:50:47 +0000</pubDate>
+   <itunes:duration>1321</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Colonial Brazil: What a Sugar Plantation Family Ate</title>
+   <description>Life in colonial Brazil, told through one day of food on a sugar estate in Bahia around seventeen hundred. What did enslaved workers, planters and market women actually eat? Watch it with pictures: https://www.youtube.com/watch?v=o__ouzSj8wM</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/1d7fcb46c0.mp3" length="10236585" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-1d7fcb46c0</guid>
+   <pubDate>Wed, 02 Dec 2026 14:48:02 +0000</pubDate>
+   <itunes:duration>1279</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What an Ordinary Persian Family Ate in a Day (Iran, c. 1850)</title>
+   <description>Village life in Iran around 1850, one meal at a time: follow an imagined Qajar-era family from dawn tea and sangak bread to the bazaar and the evening sofreh. Watch it with pictures: https://www.youtube.com/watch?v=lWpojFKyyUw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/3ee18dc556.mp3" length="10394783" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-3ee18dc556</guid>
+   <pubDate>Tue, 01 Dec 2026 23:53:21 +0000</pubDate>
+   <itunes:duration>1299</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What a Roman Family Actually Ate in a Single Day</title>
+   <description>What did a Roman family eat in a day? Follow an ordinary family from a quick breakfast of bread to the main meal of the evening. Watch it with pictures: https://www.youtube.com/watch?v=9pG3e_TOo44</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/dff8b6f085m.mp3" length="10029475" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-dff8b6f085m</guid>
+   <pubDate>Tue, 01 Dec 2026 03:31:25 +0000</pubDate>
+   <itunes:duration>1254</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty: What a Family Ate in One Day</title>
+   <description>Life in Joseon dynasty began at the kitchen fire. Follow an ordinary Korean household from dawn to night through its rice, kimchi, jang sauces and seasonal side dishes. Watch it with pictures: https://www.youtube.com/watch?v=kAKzrT3-RAg</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/342af92c70.mp3" length="10374713" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-342af92c70</guid>
+   <pubDate>Mon, 30 Nov 2026 21:04:17 +0000</pubDate>
+   <itunes:duration>1297</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+ </channel>
+</rss>
