@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>The Common Past</title>
+  <link>https://thecommonpast.com/</link>
+  <atom:link href="https://thecommonpast.com/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <description>How ordinary people lived: what families ate, how they kept warm, worked and got through the year, from Roman kitchens to Joseon winters. Calm, sourced history documentaries, about twenty minutes each. Narration is AI-generated; facts are drawn from Wikipedia.</description>
+  <itunes:summary>How ordinary people lived: what families ate, how they kept warm, worked and got through the year, from Roman kitchens to Joseon winters. Calm, sourced history documentaries, about twenty minutes each. Narration is AI-generated; facts are drawn from Wikipedia.</itunes:summary>
+  <itunes:author>The Common Past</itunes:author>
+  <itunes:owner><itunes:name>The Common Past</itunes:name><itunes:email>storylamp.studios@gmail.com</itunes:email></itunes:owner>
+  <itunes:image href="https://thecommonpast.com/podcast/cover.jpg"/>
+  <itunes:category text="History"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>What Did People Eat in Tang Dynasty China? One Family&#x27;s Day</title>
+   <description>What did people eat in Tang dynasty China? Follow one ordinary family in Chang&#x27;an, c. 750, from dawn millet gruel to lamplit supper and tea. Watch it with pictures: https://www.youtube.com/watch?v=OAiGWQiwrZw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/d93961a0e1.mp3" length="9954671" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-d93961a0e1</guid>
+   <pubDate>Fri, 18 Dec 2026 20:14:32 +0000</pubDate>
+   <itunes:duration>1244</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Food: What a Northern Family Ate, c. 1850</title>
+   <description>Life in Joseon dynasty food, far from the rice country: follow one ordinary farming family through a single winter day in cold Hamgyeong, northeast Korea, around 1850. Watch it with pictures: https://www.youtube.com/watch?v=hUIXssZsC7g</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/b416604a21.mp3" length="10211303" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-b416604a21</guid>
+   <pubDate>Fri, 18 Dec 2026 17:08:45 +0000</pubDate>
+   <itunes:duration>1276</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did the Maya Eat? One Ordinary Family&#x27;s Day, c. 750</title>
+   <description>What did the Maya eat in a single day? Follow one ordinary Classic Maya family in the Petén lowlands, from the first fire before dawn to the last tamale of the night. Watch it with pictures: https://www.youtube.com/watch?v=fpgzjDEvCBw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/d01642f10b.mp3" length="10550051" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-d01642f10b</guid>
+   <pubDate>Fri, 18 Dec 2026 14:03:20 +0000</pubDate>
+   <itunes:duration>1319</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Medieval Ethiopia? One Family&#x27;s Day</title>
+   <description>What did people eat in medieval Ethiopia? Follow one Orthodox highland farming family through a single day in Shewa, around the year fifteen twenty. Watch it with pictures: https://www.youtube.com/watch?v=XAqMBFOJD70</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/2e69d60455.mp3" length="10519960" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-2e69d60455</guid>
+   <pubDate>Thu, 17 Dec 2026 20:22:09 +0000</pubDate>
+   <itunes:duration>1315</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Medieval Cairo? One Family&#x27;s Day</title>
+   <description>What did people eat in medieval Cairo? Follow one artisan&#x27;s household through a day in Mamluk Cairo, around the year 1400, from a dawn bowl of fava beans to a late supper. Watch it with pictures: https://www.youtube.com/watch?v=yAFKXxHXAZk</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/1a828eb0de.mp3" length="11096532" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-1a828eb0de</guid>
+   <pubDate>Thu, 17 Dec 2026 17:07:47 +0000</pubDate>
+   <itunes:duration>1387</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Medieval Africa? A Day in Kilwa</title>
+   <description>What did people eat in medieval Africa? Spend one day with an ordinary Swahili family on the coral island port of Kilwa, around the year fourteen hundred. Watch it with pictures: https://www.youtube.com/watch?v=8C0TsnzCjnI</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/054366fad0.mp3" length="10344204" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-054366fad0</guid>
+   <pubDate>Thu, 17 Dec 2026 14:02:23 +0000</pubDate>
+   <itunes:duration>1293</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Medieval Spain? One Day in Córdoba, c. 1000</title>
+   <description>What did people eat in medieval Spain? Follow one ordinary household in the Caliphate of Córdoba from dawn to supper, around the year 1000. Watch it with pictures: https://www.youtube.com/watch?v=SrnqHpCPwk8</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/8652a4ec00.mp3" length="11816688" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-8652a4ec00</guid>
+   <pubDate>Wed, 16 Dec 2026 20:34:31 +0000</pubDate>
+   <itunes:duration>1477</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Food: A Jeolla Farm Family&#x27;s Day</title>
+   <description>Life in Joseon dynasty food, as one rice-farming family on the Jeonju plain lived it around 1850: barley-mixed rice, home-fermented gochujang and a market-day bowl of Jeonju bibimbap. Watch it with pictures: https://www.youtube.com/watch?v=EgLmx-FDC-k</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/2625be4d25.mp3" length="10802498" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-2625be4d25</guid>
+   <pubDate>Wed, 16 Dec 2026 17:28:37 +0000</pubDate>
+   <itunes:duration>1350</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Ayutthaya? One Family&#x27;s Day in Siam</title>
+   <description>What did people eat in Ayutthaya around 1680? Spend one day in a stilt house on the water and see how rice, fish and fermented sauces fed a Siamese family. Watch it with pictures: https://www.youtube.com/watch?v=hJ8NjKGwHck</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/a37edc43b4.mp3" length="11212101" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-a37edc43b4</guid>
+   <pubDate>Wed, 16 Dec 2026 14:07:59 +0000</pubDate>
+   <itunes:duration>1401</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Korean Food History: What a Pyongyang Family Ate in a Day</title>
+   <description>Korean food history, told through one Pyongyang townsman&#x27;s family in Joseon Korea around 1850: from a millet and soybean breakfast to midnight cold noodles. Watch it with pictures: https://www.youtube.com/watch?v=0O3B8DsZbrs</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/9f4acb158c.mp3" length="11168632" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-9f4acb158c</guid>
+   <pubDate>Tue, 15 Dec 2026 19:40:19 +0000</pubDate>
+   <itunes:duration>1396</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did Goguryeo People Eat? Life in Ancient Korea, c. 450</title>
+   <description>What did Goguryeo people eat? Step into life in ancient Korea and follow one farming household on the Pyongyang plain, c. 450, from the first fire at dawn to supper on a warm stone floor. Watch it with pictures: https://www.youtube.com/watch?v=ER5iMX1BQn8</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/da18968434.mp3" length="10209835" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-da18968434</guid>
+   <pubDate>Tue, 15 Dec 2026 14:05:33 +0000</pubDate>
+   <itunes:duration>1276</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Song Dynasty China? One Day in Hangzhou</title>
+   <description>What did people eat in Song dynasty China? Follow one ordinary Hangzhou family, c. 1250, from a dawn bowl of rice porridge to a late supper. Watch it with pictures: https://www.youtube.com/watch?v=1ByM-6g_07A</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/812b6eb3de.mp3" length="11844477" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-812b6eb3de</guid>
+   <pubDate>Mon, 14 Dec 2026 20:33:35 +0000</pubDate>
+   <itunes:duration>1480</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Ancient Korea: A Baekje Family&#x27;s Day, Dawn to Supper</title>
+   <description>Life in ancient Korea began with a fire: follow one Baekje family from dawn porridge to a late supper in Sabi, around the year 600. Watch it with pictures: https://www.youtube.com/watch?v=-opFIVb728E</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/e5b23ae4e7.mp3" length="10845552" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-e5b23ae4e7</guid>
+   <pubDate>Mon, 14 Dec 2026 17:16:52 +0000</pubDate>
+   <itunes:duration>1356</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Safavid Iran? One Family&#x27;s Day in Isfahan</title>
+   <description>What did people eat in Safavid Iran? Follow one imagined artisan household in Isfahan, around sixteen fifty, from the dawn loaf to the evening pilaw. Watch it with pictures: https://www.youtube.com/watch?v=rqupOT666MY</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/c860b2993b.mp3" length="10735424" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-c860b2993b</guid>
+   <pubDate>Mon, 14 Dec 2026 14:10:45 +0000</pubDate>
+   <itunes:duration>1342</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Edo Japan? One Family&#x27;s Day, c. 1800</title>
+   <description>What did people eat in Edo Japan around the year 1800? Follow one row-house family from the morning rice pot to the evening pickles. Watch it with pictures: https://www.youtube.com/watch?v=IpB8UlP527w</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/600d3a0872.mp3" length="10987867" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-600d3a0872</guid>
+   <pubDate>Sun, 13 Dec 2026 20:14:25 +0000</pubDate>
+   <itunes:duration>1373</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Joseon Dynasty? A Mountain Family&#x27;s Day</title>
+   <description>What did people eat in Joseon dynasty when there was almost no rice? Spend one day with an imagined fire-field farming family in the mountains of eastern Joseon, around eighteen fifty. Watch it with pictures: https://www.youtube.com/watch?v=9S09YTHG8vw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/9edbed0651.mp3" length="9906400" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-9edbed0651</guid>
+   <pubDate>Sun, 13 Dec 2026 17:09:40 +0000</pubDate>
+   <itunes:duration>1238</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in the Mali Empire? One Family&#x27;s Day</title>
+   <description>What did people eat in the Mali Empire? Follow one imagined farming and trading family in Djenné from dawn porridge to evening supper, around 1350. Watch it with pictures: https://www.youtube.com/watch?v=3NVRoRonodE</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/0fef51f27a.mp3" length="11536644" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-0fef51f27a</guid>
+   <pubDate>Sun, 13 Dec 2026 14:04:11 +0000</pubDate>
+   <itunes:duration>1442</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did Byzantines Eat? One Family&#x27;s Day in Constantinople</title>
+   <description>What did Byzantines eat in a single ordinary day? Follow one artisan family in Constantinople, around the year one thousand, from dawn bread to supper by lamplight. Watch it with pictures: https://www.youtube.com/watch?v=DfthiXq3Kv0</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/d44986e86a.mp3" length="10351733" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-d44986e86a</guid>
+   <pubDate>Sat, 12 Dec 2026 20:16:12 +0000</pubDate>
+   <itunes:duration>1294</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Joseon Dynasty Food: What a Fishing Family Ate in a Day</title>
+   <description>Joseon dynasty food was more than palace feasts. Follow one imagined south-coast fishing family from the pre-dawn tide to supper, near Tongyeong, around the year 1800. Watch it with pictures: https://www.youtube.com/watch?v=zhjYPTjqIrE</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/00b34780ee.mp3" length="10285900" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-00b34780ee</guid>
+   <pubDate>Sat, 12 Dec 2026 17:12:19 +0000</pubDate>
+   <itunes:duration>1286</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did the Incas Eat? One Family&#x27;s Day in the Andes</title>
+   <description>What did the Incas eat? Follow one farming family in the Sacred Valley near Cusco, around the year 1500, from a frosty dawn bowl of quinoa and chuño stew to a night of chicha and dried llama. Watch it with pictures: https://www.youtube.com/watch?v=Rcq8cF5ug3I</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/5e1b1a011d.mp3" length="10241803" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-5e1b1a011d</guid>
+   <pubDate>Sat, 12 Dec 2026 14:05:23 +0000</pubDate>
+   <itunes:duration>1280</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Abbasid Baghdad? One Family&#x27;s Day</title>
+   <description>What did people eat in Abbasid Baghdad? Follow one imagined artisan household in the busy Karkh quarter, from a pre-dawn breakfast to a late supper, around the year 900. Watch it with pictures: https://www.youtube.com/watch?v=RvGbnrjhLsU</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/7afb616194.mp3" length="10349222" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-7afb616194</guid>
+   <pubDate>Fri, 11 Dec 2026 22:39:35 +0000</pubDate>
+   <itunes:duration>1294</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Ancient Korea: What a Silla Family Ate in a Day</title>
+   <description>Step into a commoner&#x27;s kitchen in Gyeongju around the year 750 and discover life in ancient Korea, from the first fire at dawn to a warm floor at night. Watch it with pictures: https://www.youtube.com/watch?v=EFCC6Psp3Js</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/f14a424057.mp3" length="10959441" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-f14a424057</guid>
+   <pubDate>Fri, 11 Dec 2026 18:35:15 +0000</pubDate>
+   <itunes:duration>1370</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did Yangban Eat in Joseon Dynasty? One Family&#x27;s Day, c. 1800</title>
+   <description>What did yangban eat in Joseon dynasty? Follow one landed scholar family in Andong, Korea, around 1800, from the first jar of soy sauce at dawn to a late-night bowl made from the ancestors&#x27; own food. Watch it with pictures: https://www.youtube.com/watch?v=TZvQ7I6mmyk</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/36016c220e.mp3" length="10445361" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-36016c220e</guid>
+   <pubDate>Fri, 11 Dec 2026 14:04:21 +0000</pubDate>
+   <itunes:duration>1306</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did the Aztecs Eat? One Family&#x27;s Day in Tenochtitlan</title>
+   <description>What did the Aztecs eat? Follow one imagined commoner family through a day in Tenochtitlan around 1500, from dawn atole to evening beans. Watch it with pictures: https://www.youtube.com/watch?v=817kWgCGEwY</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/22ee8d8ecb.mp3" length="10368240" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-22ee8d8ecb</guid>
+   <pubDate>Thu, 10 Dec 2026 20:09:35 +0000</pubDate>
+   <itunes:duration>1296</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Childhood in Joseon Dynasty: One Village Boy, Seodang to Topknot</title>
+   <description>Childhood in Joseon dynasty Korea was not a drama: it was a bright New Year coat, a warm floor and a poem recited a hundred times. Watch it with pictures: https://www.youtube.com/watch?v=C5LBw5h2OGs</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/0da4cd8e19.mp3" length="10765726" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-0da4cd8e19</guid>
+   <pubDate>Thu, 10 Dec 2026 14:10:41 +0000</pubDate>
+   <itunes:duration>1346</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did Ordinary Mughals Eat in a Day? Agra, c. 1600</title>
+   <description>What did people eat in the Mughal Empire? Follow one ordinary family through a day of food in Akbar&#x27;s Agra, around the year sixteen hundred. Watch it with pictures: https://www.youtube.com/watch?v=JQN5AFdtGSI</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/4ca9cb910d.mp3" length="10418600" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-4ca9cb910d</guid>
+   <pubDate>Wed, 09 Dec 2026 20:05:14 +0000</pubDate>
+   <itunes:duration>1302</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did People Eat in Joseon Seoul? One Family&#x27;s Day, c. 1850</title>
+   <description>What did people eat in Joseon Seoul? Follow one family of small tradesmen through a winter day in walled Hanyang, from the dawn bell to supper. Watch it with pictures: https://www.youtube.com/watch?v=Yp4notP-tyU</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/0ebdcd2aee.mp3" length="9650609" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-0ebdcd2aee</guid>
+   <pubDate>Wed, 09 Dec 2026 14:07:53 +0000</pubDate>
+   <itunes:duration>1206</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Edo Period Daily Life: One Family in a Nagaya Row House</title>
+   <description>Edo period daily life was lived in narrow wooden rows of rented rooms, in a city that may have held more than a million people. Step inside one nagaya and follow an imagined carpenter&#x27;s family through a day. Watch it with pictures: https://www.youtube.com/watch?v=gK8V8jXCDAA</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/6e340c07c0.mp3" length="10471474" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-6e340c07c0</guid>
+   <pubDate>Tue, 08 Dec 2026 20:02:59 +0000</pubDate>
+   <itunes:duration>1309</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Food: One Jeju Family&#x27;s Day, 1850</title>
+   <description>Life in Joseon dynasty food was not what the costume dramas show: on Jeju Island a family ate millet, barley and seaweed, and rice was a luxury. Follow one imagined household through a single day of eating. Watch it with pictures: https://www.youtube.com/watch?v=O3sFJIZIjFQ</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/0a8da868ca.mp3" length="10251628" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-0a8da868ca</guid>
+   <pubDate>Tue, 08 Dec 2026 14:05:15 +0000</pubDate>
+   <itunes:duration>1281</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What Did Ottomans Eat? One Istanbul Family&#x27;s Day, c. 1600</title>
+   <description>What did Ottomans eat on an ordinary day? Follow one imagined artisan family in Istanbul, c. 1600, from bread and cheese before dawn to supper on the floor. Watch it with pictures: https://www.youtube.com/watch?v=_XrnTv3GysQ</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/29f8102d9b.mp3" length="10750046" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-29f8102d9b</guid>
+   <pubDate>Mon, 07 Dec 2026 14:01:40 +0000</pubDate>
+   <itunes:duration>1344</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Festivals: A Farming Family&#x27;s Year</title>
+   <description>Life in Joseon dynasty festivals was a year-long rhythm of rice cakes, fire games, swings and harvest moons. Follow one imagined farming family from Seollal to Chuseok. Watch it with pictures: https://www.youtube.com/watch?v=pFwzBd799K4</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/d9012fdffd.mp3" length="11023391" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-d9012fdffd</guid>
+   <pubDate>Sun, 06 Dec 2026 14:04:27 +0000</pubDate>
+   <itunes:duration>1378</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Market Day: Peddlers, Coins and Lunch</title>
+   <description>Life in Joseon dynasty market days were loud, crowded and full of surprises. Follow a commoner family and a bobusang peddler through one five-day market. Watch it with pictures: https://www.youtube.com/watch?v=8-EUK3v6Ikw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/c18ba25727.mp3" length="10756945" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-c18ba25727</guid>
+   <pubDate>Sat, 05 Dec 2026 15:59:41 +0000</pubDate>
+   <itunes:duration>1345</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty Winter: Ondol, Kimchi and the Hanok</title>
+   <description>Life in Joseon dynasty winter, told through one ordinary village family: how a heated stone floor, a month of kimchi making and a thatched hanok carried them to spring. Watch it with pictures: https://www.youtube.com/watch?v=g4IckB1xFnc</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/5e834b70b6.mp3" length="10402096" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-5e834b70b6</guid>
+   <pubDate>Fri, 04 Dec 2026 14:04:43 +0000</pubDate>
+   <itunes:duration>1300</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Goryeo Dynasty Daily Life: Not the Korean Food You Know</title>
+   <description>Goryeo dynasty daily life began at the hearth. Follow an ordinary farming family through one day of meals in medieval Korea, about nine hundred years ago. Watch it with pictures: https://www.youtube.com/watch?v=J5UE5H5VGRU</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/2002a8fe8d.mp3" length="10568440" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-2002a8fe8d</guid>
+   <pubDate>Thu, 03 Dec 2026 21:50:47 +0000</pubDate>
+   <itunes:duration>1321</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Colonial Brazil: What a Sugar Plantation Family Ate</title>
+   <description>Life in colonial Brazil, told through one day of food on a sugar estate in Bahia around seventeen hundred. What did enslaved workers, planters and market women actually eat? Watch it with pictures: https://www.youtube.com/watch?v=o__ouzSj8wM</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/1d7fcb46c0.mp3" length="10236585" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-1d7fcb46c0</guid>
+   <pubDate>Wed, 02 Dec 2026 14:48:02 +0000</pubDate>
+   <itunes:duration>1279</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What an Ordinary Persian Family Ate in a Day (Iran, c. 1850)</title>
+   <description>Village life in Iran around 1850, one meal at a time: follow an imagined Qajar-era family from dawn tea and sangak bread to the bazaar and the evening sofreh. Watch it with pictures: https://www.youtube.com/watch?v=lWpojFKyyUw</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/3ee18dc556.mp3" length="10394783" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-3ee18dc556</guid>
+   <pubDate>Tue, 01 Dec 2026 23:53:21 +0000</pubDate>
+   <itunes:duration>1299</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>What a Roman Family Actually Ate in a Single Day</title>
+   <description>What did a Roman family eat in a day? Follow an ordinary family from a quick breakfast of bread to the main meal of the evening. Watch it with pictures: https://www.youtube.com/watch?v=9pG3e_TOo44</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/dff8b6f085m.mp3" length="10029475" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-dff8b6f085m</guid>
+   <pubDate>Tue, 01 Dec 2026 03:31:25 +0000</pubDate>
+   <itunes:duration>1254</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Life in Joseon Dynasty: What a Family Ate in One Day</title>
+   <description>Life in Joseon dynasty began at the kitchen fire. Follow an ordinary Korean household from dawn to night through its rice, kimchi, jang sauces and seasonal side dishes. Watch it with pictures: https://www.youtube.com/watch?v=kAKzrT3-RAg</description>
+   <enclosure url="https://thecommonpast.com/podcast/audio/342af92c70.mp3" length="10374713" type="audio/mpeg"/>
+   <guid isPermaLink="false">the-common-past-342af92c70</guid>
+   <pubDate>Mon, 30 Nov 2026 21:04:17 +0000</pubDate>
+   <itunes:duration>1297</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+ </channel>
+</rss>
